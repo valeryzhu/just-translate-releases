@@ -1,6 +1,11 @@
 # Just Translate · 简译
 
-在 Zotero 里用本地大模型翻译英文论文。首次联网下载 HY-MT 模型和所需资源后，划词和 PDF 全文翻译都可以离线使用。
+没有复杂的功能和设置, 只是做好文献翻译, 让科学家不用再为翻译费心思.
+专注两个简单的功能覆盖大多数科研阅读场景:
+1. 划词翻译:在精读的过程中逐字逐句对照
+2. pdf 一件全文翻译: 适用于快速阅读, 还有方便分享给他人阅读
+   
+这些功能都基于本地翻译大模型. 断网也可以使用, 没有复杂的配置还有账号登录环节. 让你专注于阅读
 
 **[下载简译 1.0.9（XPI）](https://github.com/valeryzhu/just-translate-releases/releases/download/v1.0.9/Just-Translate-1.0.9.xpi)** · [下载 Zotero（官网）](https://www.zotero.org/download/)
 
