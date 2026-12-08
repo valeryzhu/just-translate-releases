@@ -6,7 +6,7 @@
 
 在 Zotero 中划词即译，保存译文注释，翻译整篇论文。
 
-**安装简译**　[下载 1.0.9 XPI](https://github.com/valeryzhu/just-translate-releases/releases/download/v1.0.9/Just-Translate-1.0.9.xpi)
+[下载 Zotero（官网）](https://www.zotero.org/download/) · [下载简译 1.0.9（XPI）](https://github.com/valeryzhu/just-translate-releases/releases/download/v1.0.9/Just-Translate-1.0.9.xpi)
 
 在 Zotero 打开「工具 → 插件」，把 `.xpi` 拖进插件窗口并确认安装。
 
@@ -44,7 +44,7 @@
 
 ![安装完成后 Zotero 插件窗口中的 Just Translate](docs/images/zotero-plugins-window.png)
 
-1. **安装 Zotero 插件。** 打开页面顶部的最新发行页，在 Assets 中下载 `.xpi`，拖入 Zotero「工具 → 插件」并确认安装。
+1. **安装 Zotero 插件。** 点击页面顶部的「下载简译」获取 `.xpi`，拖入 Zotero「工具 → 插件」并确认安装。
 2. **准备翻译方式。** 打开「工具 → Just Translate」，如果提示缺少配套助手，按界面提示完成准备，首次可选推荐的 HY-MT 1.8B，确认许可并下载。已有模型可直接启用，下载显示实际进度并支持续传。
 3. **开始阅读。** 打开内置示例 PDF 或自己的论文，选中文字查看译文；点击「加入注释」保存。全文翻译从工具菜单或 PDF 文件右键进入，完成后在原论文下查看中文与双语附件。
 
