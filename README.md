@@ -7,7 +7,7 @@
    
 这些功能都基于本地翻译大模型. 断网也可以使用, 没有复杂的配置还有账号登录环节. 让你专注于阅读
 
-**[下载简译 1.0.9（XPI）](https://github.com/valeryzhu/just-translate-releases/releases/download/v1.0.9/Just-Translate-1.0.9.xpi)** · [下载 Zotero（官网）](https://www.zotero.org/download/)
+**[下载简译 1.0.10（XPI）](https://github.com/valeryzhu/just-translate-releases/releases/download/v1.0.10/Just-Translate-1.0.10.xpi)** · [下载 Zotero（官网）](https://www.zotero.org/download/)
 
 ## 首次设置
 
